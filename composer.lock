@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "9d91deff59d9936db4b8ef5058f1eb2c",
+    "content-hash": "19f5cf3c5d376ac77a75dd873bed2ac2",
     "packages": [
         {
             "name": "adhocore/json-comment",
@@ -1076,7 +1076,7 @@
         },
         {
             "name": "sof3/await-generator",
-            "version": "dev-devtools-shading-compat",
+            "version": "dev-main",
             "source": {
                 "type": "git",
                 "url": "https://github.com/AxolotlBucketLabs/await-generator",
@@ -1098,6 +1098,7 @@
                 "phpstan/phpstan": "^0.12.84",
                 "phpunit/phpunit": "^9"
             },
+            "default-branch": true,
             "type": "library",
             "extra": {
                 "virion": {
@@ -1131,12 +1132,15 @@
             ],
             "authors": [
                 {
+                    "name": "AxolotlBucketLabs"
+                },
+                {
                     "name": "SOFe",
                     "email": "sofe2038@gmail.com"
                 }
             ],
             "description": "Use async/await in PHP using generators",
-            "time": "2026-11-06T13:24:39+00:00"
+            "time": "2026-11-25T19:57:15+00:00"
         },
         {
             "name": "symfony/filesystem",
@@ -3834,7 +3838,7 @@
     "aliases": [
         {
             "package": "sof3/await-generator",
-            "version": "dev-devtools-shading-compat",
+            "version": "dev-main",
             "alias": "3.6.2",
             "alias_normalized": "3.6.2.0"
         }
